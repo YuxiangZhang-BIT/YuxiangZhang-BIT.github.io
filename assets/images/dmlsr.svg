@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">DMLSR visual summary</title><desc id="desc">Hyperspectral vectors are projected by discriminative marginalized regression into separable classes.</desc>
+  <rect width="640" height="360" fill="#fafafa"/><text x="28" y="46" font-family="Arial" font-size="28" font-weight="700" fill="#285b88">DMLSR</text>
+  <g transform="translate(42 91)"><rect width="128" height="205" rx="8" fill="#edf1f4" stroke="#9ca9b3" stroke-width="2"/><path d="M17 170C30 74 42 58 56 157S85 214 111 39" fill="none" stroke="#4287b5" stroke-width="5"/><path d="M17 139C38 193 53 70 75 111s24 70 36-39" fill="none" stroke="#cf6b61" stroke-width="5"/><path d="M17 194c34-31 49-128 94-101" fill="none" stroke="#6ba271" stroke-width="5"/><text x="64" y="230" text-anchor="middle" font-family="Arial" font-size="15">Spectral vectors</text></g>
+  <path d="M192 193h74" stroke="#707b84" stroke-width="5"/><path d="m258 184 18 9-18 9" fill="none" stroke="#707b84" stroke-width="5"/>
+  <g transform="translate(293 105)"><rect width="145" height="176" rx="12" fill="#e5ebf2" stroke="#8396a6" stroke-width="2"/><text x="72" y="68" text-anchor="middle" font-family="Arial" font-size="18">Discriminative</text><text x="72" y="98" text-anchor="middle" font-family="Arial" font-size="18">Marginalized</text><text x="72" y="128" text-anchor="middle" font-family="Arial" font-size="18">Regression</text></g>
+  <path d="M459 193h67" stroke="#707b84" stroke-width="5"/><path d="m518 184 18 9-18 9" fill="none" stroke="#707b84" stroke-width="5"/>
+  <g transform="translate(558 114)"><circle cx="8" cy="18" r="9" fill="#4f86ba"/><circle cx="36" cy="6" r="9" fill="#4f86ba"/><circle cx="55" cy="30" r="9" fill="#4f86ba"/><circle cx="0" cy="125" r="9" fill="#d06a63"/><circle cx="31" cy="144" r="9" fill="#d06a63"/><circle cx="60" cy="119" r="9" fill="#d06a63"/></g>
+</svg>

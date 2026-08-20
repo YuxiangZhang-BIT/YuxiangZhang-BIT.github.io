@@ -1,0 +1,5 @@
+YuxiangZhang-CV-new.pdf
+*.pdf
+.DS_Store
+__pycache__/
+google_scholar_crawler/results/

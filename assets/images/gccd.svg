@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">GCCD visual summary</title><desc id="desc">Two temporal domains are expanded by a generator for cross-domain change detection.</desc>
+  <rect width="640" height="360" fill="#fafafa"/><text x="28" y="46" font-family="Arial" font-size="28" font-weight="700" fill="#285b88">GCCD</text>
+  <g transform="translate(34 91)"><rect width="125" height="90" rx="7" fill="#93b3a0"/><path d="M0 0h54v37H0zM76 0h49v62H76zM0 60h80v30H0z" fill="#4f7e72"/><text x="62" y="113" text-anchor="middle" font-family="Arial" font-size="15">Time 1</text></g>
+  <g transform="translate(34 227)"><rect width="125" height="90" rx="7" fill="#aab4ca"/><path d="M0 0h54v37H0zM76 0h49v62H76zM0 60h80v30H0z" fill="#65758e"/><circle cx="96" cy="25" r="18" fill="#d8906f"/><text x="62" y="113" text-anchor="middle" font-family="Arial" font-size="15">Time 2</text></g>
+  <path d="M177 136h65M177 272h65" stroke="#68737d" stroke-width="5"/><path d="m234 127 18 9-18 9M234 263l18 9-18 9" fill="none" stroke="#68737d" stroke-width="5"/>
+  <g transform="translate(263 91)"><path d="m0 22 70-22 70 22v198l-70 22-70-22z" fill="#e8edf2" stroke="#8192a1" stroke-width="2"/><text x="70" y="94" text-anchor="middle" font-family="Arial" font-size="18">Generative</text><text x="70" y="120" text-anchor="middle" font-family="Arial" font-size="18">Domain</text><text x="70" y="146" text-anchor="middle" font-family="Arial" font-size="18">Expansion</text></g>
+  <path d="M420 212h62" stroke="#68737d" stroke-width="5"/><path d="m474 203 18 9-18 9" fill="none" stroke="#68737d" stroke-width="5"/>
+  <g transform="translate(506 105)"><rect width="101" height="190" rx="8" fill="#dde5d5"/><path d="M0 0h48v78H0z" fill="#6b9880"/><path d="M48 0h53v52H48z" fill="#9ebd7d"/><path d="M0 78h32v112H0z" fill="#87a9b5"/><path d="M32 52h69v95H32z" fill="#d2766f"/><path d="M32 147h69v43H32z" fill="#e7c466"/><text x="50" y="214" text-anchor="middle" font-family="Arial" font-size="15">Change map</text></g>
+</svg>
