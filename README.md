@@ -1,6 +1,6 @@
 # Yuxiang Zhang — Academic Homepage
 
-Static academic homepage for Yuxiang Zhang, following the information architecture and publication presentation style of [Chenyang Liu's homepage](https://chen-yang-liu.github.io/).
+Static academic homepage for Yuxiang Zhang.
 
 The site uses plain HTML, CSS, and JavaScript. No build step or dependency installation is required.
 
