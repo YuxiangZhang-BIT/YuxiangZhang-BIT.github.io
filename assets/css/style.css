@@ -275,7 +275,8 @@ button { font: inherit; }
 }
 
 .footer-visitors { flex: 0 1 46%; min-width: 220px; }
-.visitor-map-placeholder {
+.visitor-map {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -286,7 +287,23 @@ button { font: inherit; }
   border-radius: 3px;
   font-size: 0.83rem;
 }
-.visitor-map-placeholder span:first-child { font-size: 2.2rem; }
+.visitor-map svg { display: block; width: 100%; height: auto; }
+.visitor-map-country { fill: #8496a5; stroke: #f7fafc; stroke-width: 0.35; }
+.visitor-map-dot { fill: #e74c5b; stroke: #fff; stroke-width: 0.7; cursor: default; }
+.visitor-tooltip {
+  position: absolute;
+  z-index: 2;
+  max-width: 180px;
+  padding: 0.5rem 0.6rem;
+  color: #fff;
+  background: rgba(28, 39, 46, 0.94);
+  border-radius: 3px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.22);
+  font-size: 0.72rem;
+  line-height: 1.35;
+  pointer-events: none;
+}
+.visitor-tooltip[hidden] { display: none; }
 .pageview-count { margin: 0.45rem 0 0; text-align: center; }
 .footer-meta { flex: 1 1 auto; text-align: right; }
 .footer-meta p { margin: 0.22rem 0; }

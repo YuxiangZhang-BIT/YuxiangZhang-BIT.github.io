@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "yuxiangzhang-bit-github-io",
+  "main": "cloudflare/visitor-map-worker.js",
+  "compatibility_date": "2026-08-23",
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1
+  },
+  "kv_namespaces": [
+    {
+      "binding": "VISITORS",
+      "id": "d5fe118800834cf28970188d626d14f7"
+    }
+  ]
+}
