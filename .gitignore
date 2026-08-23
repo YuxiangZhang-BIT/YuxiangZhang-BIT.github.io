@@ -3,3 +3,4 @@ YuxiangZhang-CV-new.pdf
 .DS_Store
 __pycache__/
 google_scholar_crawler/results/
+.wrangler/
