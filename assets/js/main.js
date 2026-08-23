@@ -82,7 +82,7 @@
           const paper = publications[element.dataset.scholarPaperId];
           const paperCitations = Number(paper?.citations);
           if (!Number.isFinite(paperCitations)) return;
-          element.textContent = `${paperCitations.toLocaleString('en-US')} citations`;
+          element.textContent = paperCitations.toLocaleString('en-US');
           element.title = updatedLabel;
         });
         return;
