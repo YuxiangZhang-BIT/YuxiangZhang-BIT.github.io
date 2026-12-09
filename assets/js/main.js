@@ -61,8 +61,8 @@
   const updateScholarCitations = async () => {
     const today = new Date().toISOString().slice(0, 10);
     const sources = [
-      `https://raw.githubusercontent.com/YuxiangZhang-BIT/YuxiangZhang-BIT.github.io/google-scholar-stats/gs_data.json?v=${today}`,
-      `https://cdn.jsdelivr.net/gh/YuxiangZhang-BIT/YuxiangZhang-BIT.github.io@google-scholar-stats/gs_data.json?v=${today}`
+      `https://raw.githubusercontent.com/YuxiangZhang-BIT/YuxiangZhang-BIT.github.io/google-scholar-stats/gs_data.json?v=${Date.now()}`,
+      `https://cdn.jsdelivr.net/gh/YuxiangZhang-BIT/YuxiangZhang-BIT.github.io@google-scholar-stats/gs_data.json?v=${Date.now()}`
     ];
 
     for (const source of sources) {
