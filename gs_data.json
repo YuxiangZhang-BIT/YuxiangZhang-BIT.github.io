@@ -1,0 +1,134 @@
+{
+  "scholar_id": "GDaXojIAAAAJ",
+  "name": "Yuxiang Zhang (张宇翔)",
+  "citedby": 2552,
+  "hindex": 18,
+  "i10index": 23,
+  "updated": "2026-12-09T09:52:43.493645+00:00",
+  "publications": {
+    "W7OEmFMy1HYC": {
+      "title": "Single-source domain expansion network for cross-scene hyperspectral image classification",
+      "citations": 400
+    },
+    "zYLM7Y9cAGgC": {
+      "title": "Graph information aggregation cross-domain few-shot learning for hyperspectral image classification",
+      "citations": 400
+    },
+    "d1gkVwhDpl0C": {
+      "title": "Topological structure and semantic information transfer network for cross-scene hyperspectral image classification",
+      "citations": 350
+    },
+    "Y0pCki6q_DkC": {
+      "title": "Language-aware domain generalization network for cross-scene hyperspectral image classification",
+      "citations": 259
+    },
+    "UeHWp8X0CEIC": {
+      "title": "Hyperspectral and LiDAR data classification based on structural optimization transmission",
+      "citations": 255
+    },
+    "u5HHmVD_uO8C": {
+      "title": "Cross-scene hyperspectral image classification with discriminative cooperative alignment",
+      "citations": 149
+    },
+    "eQOLeE2rZwMC": {
+      "title": "Cross-scene joint classification of multisource data with multilevel domain adaption network",
+      "citations": 122
+    },
+    "3fE2CSJIrl8C": {
+      "title": "Cross-domain hyperspectral image classification based on bi-directional domain adaptation",
+      "citations": 97
+    },
+    "aqlVkmm33-oC": {
+      "title": "SpectralX: Parameter-efficient domain generalization for spectral remote sensing foundation models",
+      "citations": 76
+    },
+    "LkGwnXOMwfcC": {
+      "title": "Hyunida: Breaking label set constraints for universal domain adaptation in cross-scene hyperspectral image classification",
+      "citations": 51
+    },
+    "kNdYIx-mwKoC": {
+      "title": "AgriFM: A multi-source temporal remote sensing foundation model for Agriculture mapping",
+      "citations": 50
+    },
+    "u-x6o8ySG0sC": {
+      "title": "Structure-aware collaborative representation for hyperspectral image classification",
+      "citations": 45
+    },
+    "Tyk-4Ss8FVUC": {
+      "title": "Physically constrained transfer learning through shared abundance space for hyperspectral image classification",
+      "citations": 42
+    },
+    "ufrVoPGSRksC": {
+      "title": "Multiple attention network for spartina alterniflora segmentation using multitemporal remote sensing images",
+      "citations": 37
+    },
+    "9yKSN-GCB0IC": {
+      "title": "Discriminative marginalized least-squares regression for hyperspectral image classification",
+      "citations": 37
+    },
+    "hqOjcs7Dif8C": {
+      "title": "Locality robust domain adaptation for cross-scene hyperspectral image classification",
+      "citations": 32
+    },
+    "qjMakFHDy7sC": {
+      "title": "Dual graph cross-domain few-shot learning for hyperspectral image classification",
+      "citations": 26
+    },
+    "KlAtU1dfN6UC": {
+      "title": "Fine-grained hierarchical crop type classification from integrated hyperspectral EnMAP data and multispectral sentinel-2 time series: A large-scale dataset and dual-stream …",
+      "citations": 21
+    },
+    "roLk4NBRz8UC": {
+      "title": "Unbalanced class learning network with scale-adaptive perception for complicated scene in remote sensing images segmentation",
+      "citations": 17
+    },
+    "MXK_kJrjxJIC": {
+      "title": "UniTS: Unified time series generative model for remote sensing",
+      "citations": 16
+    },
+    "_kc_bZDykSQC": {
+      "title": "Alliance: All-in-one spectral-spatial-frequency awareness foundation model",
+      "citations": 15
+    },
+    "Se3iqnhoufwC": {
+      "title": "GCCD: A generative cross-domain change detection network",
+      "citations": 10
+    },
+    "WF5omc3nYNoC": {
+      "title": "Multi-modal domain generalization for cross-scene hyperspectral image classification",
+      "citations": 10
+    },
+    "M3ejUd6NZC8C": {
+      "title": "An integrated atmospheric-topographic correction framework for land surface reflectance estimation using a spatial-spectral Attention U-Net model",
+      "citations": 8
+    },
+    "_FxGoFyzp5QC": {
+      "title": "Mask-reconstruction-based decoupled convolution network for hyperspectral imagery classification",
+      "citations": 7
+    },
+    "IjCSPb-OGe4C": {
+      "title": "Domain adaptation based on graph and statistical features for cross-scene hyperspectral image classification",
+      "citations": 6
+    },
+    "YOwf2qJgpHMC": {
+      "title": "LiteMFT: Lightweight Multi-modal Fine-Tuning for Semantic Segmentation",
+      "citations": 5
+    },
+    "qxL8FJ1GzNcC": {
+      "title": "Mitigating Topographic Effects in Optical Remote Sensing: From surface reflectance to high-level products",
+      "citations": 5
+    },
+    "YsMSGLbcyi4C": {
+      "title": "SrTR: Self-reasoning transformer with visual-linguistic knowledge for scene graph generation",
+      "citations": 3
+    },
+    "4TOpqqG69KYC": {
+      "title": "Block-Wise Contrastive Few-Shot Learning With Multiview Mixing for Hyperspectral Image Cross-Scene Classification",
+      "citations": 1
+    },
+    "4DMP91E08xMC": {
+      "title": "Spectral Unmixing-Guided Prompt Network for Cross-Domain Hyperspectral Image Classification",
+      "citations": 0
+    }
+  }
+}
